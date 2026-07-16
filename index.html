@@ -1,0 +1,531 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BVMH Groundworks - Sussex Groundworks Contractor</title>
+<meta name="description" content="Foundations, piling, underpinning, demolition and drainage across West Sussex and London. Trading since 2004, 150+ Checkatrade reviews.">
+<link rel="icon" href="img/logo.png">
+<meta property="og:type" content="website">
+<meta property="og:title" content="BVMH Groundworks - Sussex Groundworks Contractor">
+<meta property="og:description" content="Foundations, piling, underpinning, demolition and drainage across West Sussex and London. Trading since 2004.">
+<meta property="og:image" content="https://andrei170.github.io/bvmh-groundworks-demo/img/hero-banner.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<script src="https://code.iconify.design/iconify-icon/1.0.8/iconify-icon.min.js"></script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "GeneralContractor",
+  "name": "BVMH Groundworks",
+  "image": "https://andrei170.github.io/bvmh-groundworks-demo/img/logo.png",
+  "telephone": "+441903536587",
+  "email": "info@bvmhgroundworks.com",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Sunnydell, Brooks Green",
+    "addressLocality": "Horsham",
+    "addressRegion": "West Sussex",
+    "postalCode": "RH13 0JW",
+    "addressCountry": "GB"
+  },
+  "areaServed": ["Horsham", "Worthing", "Brighton", "West Sussex", "London"],
+  "foundingDate": "2004"
+}
+</script>
+<style>
+  :root{
+    --bg:#0b0f14; --bg2:#121820; --panel:rgba(255,255,255,.045); --panel-brd:rgba(255,255,255,.1);
+    --ink:#eef1f4; --mut:#9aa5b0; --mut2:#6d7982;
+    --blue:#0198dd; --blue2:#4fc0f0; --ink-dark:#0f1216;
+    --glass:rgba(255,255,255,.06); --glass-brd:rgba(255,255,255,.12);
+    --radius:18px;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation-duration:.01ms !important;transition-duration:.01ms !important}}
+  body{
+    font-family:'Inter',-apple-system,BlinkMacSystemFont,sans-serif;
+    background:var(--bg); color:var(--ink); line-height:1.6; -webkit-font-smoothing:antialiased;
+    overflow-x:hidden;
+  }
+  h1,h2,h3,.disp{font-family:'Fraunces',serif;letter-spacing:-.01em}
+  a{color:inherit;text-decoration:none}
+  img{max-width:100%;display:block}
+  .wrap{max-width:1180px;margin:0 auto;padding:0 24px}
+  :focus-visible{outline:2px solid var(--blue2);outline-offset:3px}
+  .eyebrow{font-size:12.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--blue2);font-weight:700}
+
+  .demoribbon{background:linear-gradient(90deg,#0e141c,#141c26);border-bottom:1px solid var(--panel-brd);
+    text-align:center;font-size:12.5px;color:var(--mut);padding:8px 14px}
+  .demoribbon b{color:var(--blue2)}
+
+  nav{position:sticky;top:0;z-index:50;padding:16px 0;transition:.35s;background:transparent}
+  nav.shrink{background:rgba(11,15,20,.85);backdrop-filter:blur(14px) saturate(140%);border-bottom:1px solid var(--panel-brd);padding:10px 0}
+  .navrow{display:flex;align-items:center;justify-content:space-between;gap:20px}
+  .brand{display:flex;align-items:center;gap:10px}
+  .brand .logobadge{background:#fff;border-radius:9px;padding:6px 12px;display:inline-flex;align-items:center;
+    box-shadow:0 4px 14px rgba(0,0,0,.25)}
+  .brand img{height:32px;width:auto;display:block}
+  footer .brand .logobadge{padding:8px 14px}
+  footer .brand img{height:34px}
+  .navlinks{display:flex;gap:28px;font-size:14.5px;font-weight:600;color:var(--mut)}
+  .navlinks a:hover{color:var(--ink)}
+  @media(max-width:860px){.navlinks{display:none}}
+  .navcta{background:var(--blue);color:#fff;padding:10px 20px;border-radius:99px;font-weight:700;font-size:14px;
+    position:relative;overflow:hidden;white-space:nowrap}
+  .navcta::after{content:"";position:absolute;inset:0;background:linear-gradient(115deg,transparent 30%,rgba(255,255,255,.35) 50%,transparent 70%);
+    transform:translateX(-120%);transition:transform .6s}
+  .navcta:hover::after{transform:translateX(120%)}
+
+  .hero{position:relative;padding:64px 0 80px;overflow:hidden}
+  .heroPhoto{position:absolute;inset:0;background-image:url('img/hero-banner.jpg');background-size:cover;background-position:center;opacity:.28}
+  .heroGrad{position:absolute;inset:0;background:linear-gradient(180deg,rgba(11,15,20,.55),rgba(11,15,20,.95) 62%,var(--bg))}
+  .heroGlow{position:absolute;top:-10%;right:-8%;width:55%;height:65%;
+    background:radial-gradient(circle,rgba(1,152,221,.24),transparent 65%);filter:blur(10px);pointer-events:none}
+  svg.grain{position:absolute;inset:0;width:100%;height:100%;opacity:.05;pointer-events:none}
+  .herobody{position:relative;display:grid;grid-template-columns:1.1fr .9fr;gap:48px;align-items:center}
+  @media(max-width:940px){.herobody{grid-template-columns:1fr}}
+  .badgerow{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:22px}
+  .pillbadge{display:inline-flex;align-items:center;gap:6px;background:var(--panel);border:1px solid var(--panel-brd);
+    padding:7px 13px;border-radius:99px;font-size:12.5px;font-weight:600;color:var(--mut)}
+  .pillbadge iconify-icon{color:var(--blue2);font-size:15px}
+  h1.hh{font-size:clamp(32px,5vw,54px);font-weight:600;line-height:1.08;margin-bottom:20px}
+  h1.hh .grad{background:linear-gradient(120deg,var(--blue2),#bfe8fb 40%,var(--blue2));-webkit-background-clip:text;background-clip:text;color:transparent}
+  .herosub{font-size:17px;color:var(--mut);max-width:520px;margin-bottom:30px}
+  .herobtns{display:flex;gap:14px;flex-wrap:wrap;margin-bottom:34px}
+  .btn{display:inline-flex;align-items:center;gap:8px;font-weight:700;font-size:15px;padding:14px 26px;border-radius:99px;
+    position:relative;overflow:hidden;transition:transform .25s}
+  .btn:hover{transform:translateY(-2px)}
+  .btn::after{content:"";position:absolute;inset:0;background:linear-gradient(115deg,transparent 30%,rgba(255,255,255,.35) 50%,transparent 70%);
+    transform:translateX(-120%);transition:transform .6s}
+  .btn:hover::after{transform:translateX(120%)}
+  .btn-primary{background:var(--blue);color:#fff}
+  .btn-ghost{border:1px solid var(--panel-brd);color:var(--ink);background:var(--panel)}
+  .statsrow{display:flex;gap:34px;flex-wrap:wrap}
+  .statitem b{display:block;font-family:'Fraunces',serif;font-size:26px;font-weight:600}
+  .statitem span{font-size:12.5px;color:var(--mut2);text-transform:uppercase;letter-spacing:.08em}
+
+  .heroCard{background:var(--glass);border:1px solid var(--glass-brd);border-radius:22px;padding:26px;
+    backdrop-filter:blur(16px);box-shadow:0 30px 70px rgba(0,0,0,.4)}
+  .heroCard h3{font-size:19px;font-weight:600;margin-bottom:4px}
+  .heroCard p.small{color:var(--mut);font-size:13.5px;margin-bottom:18px}
+  .field{margin-bottom:12px}
+  .field label{display:block;font-size:12px;color:var(--mut2);margin-bottom:5px;text-transform:uppercase;letter-spacing:.06em}
+  .field input,.field textarea{width:100%;padding:11px 13px;border-radius:10px;border:1px solid var(--panel-brd);
+    background:rgba(255,255,255,.03);color:var(--ink);font-family:inherit;font-size:14.5px}
+  .field textarea{resize:vertical;min-height:64px}
+  .field input::placeholder{color:var(--mut2)}
+  .heroCard .btn{width:100%;justify-content:center;margin-top:6px}
+  .heroCard .fine{font-size:11.5px;color:var(--mut2);text-align:center;margin-top:10px}
+
+  .marquee{border-top:1px solid var(--panel-brd);border-bottom:1px solid var(--panel-brd);background:var(--bg2);
+    padding:16px 0;overflow:hidden;white-space:nowrap}
+  .mtrack{display:inline-flex;gap:44px;animation:scroll 32s linear infinite}
+  @keyframes scroll{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+  .mtrack span{font-size:13.5px;font-weight:700;letter-spacing:.05em;text-transform:uppercase;color:var(--mut2);display:inline-flex;align-items:center;gap:10px}
+  .mtrack span iconify-icon{color:var(--blue2);font-size:15px}
+
+  section{padding:88px 0}
+  .sechead{max-width:640px;margin-bottom:48px}
+  .sechead h2{font-size:clamp(26px,3.6vw,38px);font-weight:600;margin:10px 0 12px}
+  .sechead p{color:var(--mut);font-size:16px}
+  [data-reveal]{opacity:0;transform:translateY(26px);transition:opacity .7s ease,transform .7s ease}
+  [data-reveal].in{opacity:1;transform:translateY(0)}
+
+  .bento{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:170px;gap:16px}
+  @media(max-width:940px){.bento{grid-template-columns:repeat(2,1fr)}}
+  @media(max-width:560px){.bento{grid-template-columns:1fr}}
+  .bcard{background:var(--panel);border:1px solid var(--panel-brd);border-radius:var(--radius);padding:22px;
+    display:flex;flex-direction:column;justify-content:space-between;position:relative;overflow:hidden;transition:.3s}
+  .bcard:hover{border-color:rgba(1,152,221,.4);transform:translateY(-3px)}
+  .bcard.big{grid-column:span 2;grid-row:span 2}
+  .bcard iconify-icon{font-size:26px;color:var(--blue2)}
+  .bcard h4{font-size:16.5px;font-weight:700;margin-top:12px}
+  .bcard p{font-size:13.5px;color:var(--mut);margin-top:6px}
+  .bcard.big h4{font-size:21px}
+  .bcard.big p{font-size:14.5px;max-width:80%}
+  .bcard.photo{background-size:cover;background-position:center}
+  .bcard.photo::before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(11,15,20,.15),rgba(11,15,20,.92))}
+  .bcard.photo>*{position:relative;z-index:1}
+
+  .gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+  @media(max-width:760px){.gallery{grid-template-columns:repeat(2,1fr)}}
+  .gitem{border-radius:14px;overflow:hidden;aspect-ratio:4/3;cursor:pointer;position:relative;border:1px solid var(--panel-brd)}
+  .gitem img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+  .gitem:hover img{transform:scale(1.08)}
+  .gitem .tag{position:absolute;bottom:10px;left:10px;background:rgba(11,15,20,.8);backdrop-filter:blur(6px);
+    padding:6px 12px;border-radius:8px;font-size:12.5px;font-weight:600}
+  .lightbox{position:fixed;inset:0;background:rgba(4,6,8,.92);display:none;align-items:center;justify-content:center;z-index:200;padding:30px}
+  .lightbox.open{display:flex}
+  .lightbox img{max-width:90vw;max-height:85vh;border-radius:12px}
+  .lightbox .close{position:absolute;top:24px;right:28px;font-size:30px;color:#fff;cursor:pointer;line-height:1}
+
+  .steps{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+  @media(max-width:860px){.steps{grid-template-columns:1fr 1fr}}
+  @media(max-width:560px){.steps{grid-template-columns:1fr}}
+  .step{background:var(--panel);border:1px solid var(--panel-brd);border-radius:var(--radius);padding:22px}
+  .stepnum{font-family:'Fraunces',serif;font-size:30px;color:var(--blue2);font-weight:600}
+  .step h4{margin:10px 0 6px;font-size:16px;font-weight:700}
+  .step p{font-size:13.5px;color:var(--mut)}
+
+  .revwrap{display:grid;grid-template-columns:.9fr 1.1fr;gap:32px;align-items:center}
+  @media(max-width:860px){.revwrap{grid-template-columns:1fr}}
+  .revstat{background:linear-gradient(160deg,rgba(1,152,221,.16),var(--panel));border:1px solid var(--panel-brd);
+    border-radius:var(--radius);padding:34px;text-align:center}
+  .revstat .big{font-family:'Fraunces',serif;font-size:52px;font-weight:600}
+  .revstat p{color:var(--mut);font-size:14px;margin-top:6px}
+  .revcard{background:var(--panel);border:1px solid var(--panel-brd);border-radius:var(--radius);padding:26px}
+  .revcard h4{font-family:'Fraunces',serif;font-size:18px;font-weight:600;margin-bottom:10px}
+  .revcard p{color:var(--mut);font-size:14.5px;line-height:1.6}
+
+  .band{background:var(--bg2);border-top:1px solid var(--panel-brd);border-bottom:1px solid var(--panel-brd)}
+  .bandgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;padding:52px 24px;max-width:1180px;margin:0 auto}
+  @media(max-width:760px){.bandgrid{grid-template-columns:1fr}}
+  .banditem{display:flex;gap:14px;align-items:flex-start}
+  .banditem iconify-icon{font-size:26px;color:var(--blue2);flex-shrink:0;margin-top:2px}
+  .banditem h4{font-size:15.5px;font-weight:700;margin-bottom:4px}
+  .banditem p{font-size:13.5px;color:var(--mut)}
+
+  .chips{display:flex;flex-wrap:wrap;gap:10px}
+  .chip{background:var(--panel);border:1px solid var(--panel-brd);padding:9px 16px;border-radius:99px;font-size:14px;font-weight:600;
+    display:inline-flex;align-items:center;gap:7px}
+  .chip iconify-icon{color:var(--blue2);font-size:15px}
+  .arwrap{display:grid;grid-template-columns:.85fr 1.15fr;gap:32px;align-items:start;margin-top:8px}
+  @media(max-width:860px){.arwrap{grid-template-columns:1fr}}
+  .mapwrap{border-radius:var(--radius);overflow:hidden;border:1px solid var(--panel-brd);aspect-ratio:4/3}
+  .mapwrap iframe{width:100%;height:100%;border:0;filter:grayscale(.25) invert(.92) contrast(.9)}
+
+  .faq{max-width:760px}
+  .qitem{border-bottom:1px solid var(--panel-brd)}
+  .qhead{display:flex;justify-content:space-between;align-items:center;padding:20px 4px;cursor:pointer;font-weight:700;font-size:15.5px}
+  .qhead iconify-icon{transition:transform .3s;color:var(--blue2);flex-shrink:0}
+  .qitem.open .qhead iconify-icon{transform:rotate(45deg)}
+  .qbody{max-height:0;overflow:hidden;transition:max-height .35s ease}
+  .qbody p{color:var(--mut);font-size:14.5px;padding:0 4px 20px;line-height:1.65}
+
+  .finalcta{text-align:center;background:linear-gradient(160deg,rgba(1,152,221,.18),var(--bg2));
+    border:1px solid var(--panel-brd);border-radius:24px;padding:64px 30px;position:relative;overflow:hidden}
+  .finalcta h2{font-size:clamp(26px,4vw,38px);margin-bottom:14px}
+  .finalcta p{color:var(--mut);max-width:520px;margin:0 auto 26px;font-size:16px}
+
+  footer{padding:50px 0 90px;border-top:1px solid var(--panel-brd);font-size:13.5px;color:var(--mut2)}
+  .footgrid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:30px;margin-bottom:30px}
+  @media(max-width:760px){.footgrid{grid-template-columns:1fr}}
+  .footgrid h5{color:var(--ink);font-size:14px;margin-bottom:12px}
+  .footgrid a{display:block;color:var(--mut2);margin-bottom:8px}
+  .footgrid a:hover{color:var(--ink)}
+  .socialrow{display:flex;gap:12px;margin-top:10px}
+  .socialrow a{width:36px;height:36px;border:1px solid var(--panel-brd);border-radius:99px;display:flex;align-items:center;justify-content:center}
+  .socialrow a:hover{border-color:var(--blue)}
+  .footbottom{border-top:1px solid var(--panel-brd);padding-top:20px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
+
+  .mobilecta{position:fixed;bottom:0;left:0;right:0;z-index:60;display:none;gap:10px;padding:12px 14px;
+    background:rgba(11,15,20,.94);backdrop-filter:blur(14px);border-top:1px solid var(--panel-brd)}
+  @media(max-width:760px){.mobilecta{display:flex}}
+  .mobilecta a{flex:1;text-align:center;padding:13px;border-radius:99px;font-weight:700;font-size:14px}
+  .mobilecta .call{background:var(--panel);border:1px solid var(--panel-brd);color:var(--ink)}
+  .mobilecta .quote{background:var(--blue);color:#fff}
+</style>
+</head>
+<body>
+
+<div class="demoribbon">Concept demo built to show what's possible for <b>BVMH Groundworks</b> &middot; not the live site</div>
+
+<div class="heroGlow" aria-hidden="true"></div>
+
+<nav id="nav">
+  <div class="wrap navrow">
+    <a class="brand" href="#top"><span class="logobadge"><img src="img/logo.png" alt="BVMH Groundworks logo"></span></a>
+    <div class="navlinks">
+      <a href="#services">Services</a>
+      <a href="#projects">Projects</a>
+      <a href="#reviews">Reviews</a>
+      <a href="#areas">Areas</a>
+      <a href="#faq">FAQ</a>
+    </div>
+    <a class="navcta" href="tel:01903536587">Call 01903 536587</a>
+  </div>
+</nav>
+
+<header class="hero" id="top">
+  <div class="heroPhoto"></div>
+  <div class="heroGrad"></div>
+  <svg class="grain" aria-hidden="true">
+    <filter id="grain"><feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="2" stitchTiles="stitch"/><feColorMatrix type="saturate" values="0"/></filter>
+    <rect width="100%" height="100%" filter="url(#grain)"/>
+  </svg>
+  <div class="wrap herobody">
+    <div>
+      <div class="badgerow">
+        <span class="pillbadge"><iconify-icon icon="mdi:star"></iconify-icon>150+ reviews on Checkatrade</span>
+        <span class="pillbadge"><iconify-icon icon="mdi:calendar-check-outline"></iconify-icon>Trading since 2004</span>
+        <span class="pillbadge"><iconify-icon icon="mdi:map-marker"></iconify-icon>Horsham &amp; West Sussex</span>
+      </div>
+      <h1 class="hh">Groundworks done right, <span class="grad">from foundations to finish.</span></h1>
+      <p class="herosub">Foundations, piling, underpinning, demolition and drainage for residential and commercial projects across West Sussex and London. 45+ years of combined team experience.</p>
+      <div class="herobtns">
+        <a class="btn btn-primary" href="#quote"><iconify-icon icon="mdi:home-search-outline"></iconify-icon>Book a free site visit</a>
+        <a class="btn btn-ghost" href="tel:01903536587"><iconify-icon icon="mdi:phone"></iconify-icon>01903 536587</a>
+      </div>
+      <div class="statsrow">
+        <div class="statitem"><b>150+</b><span>Checkatrade reviews</span></div>
+        <div class="statitem"><b>2004</b><span>trading since</span></div>
+        <div class="statitem"><b>45+ years</b><span>combined experience</span></div>
+      </div>
+    </div>
+
+    <div class="heroCard" id="quote" data-reveal>
+      <h3>Book a free site visit</h3>
+      <p class="small">No-obligation quote, foundations to full groundworks.</p>
+      <form onsubmit="event.preventDefault();this.querySelector('.btn').textContent='Thanks - we\'ll be in touch shortly';">
+        <div class="field"><label for="qname">Name</label><input id="qname" type="text" placeholder="Your name" required></div>
+        <div class="field"><label for="qphone">Phone</label><input id="qphone" type="tel" placeholder="07xxx xxxxxx" required></div>
+        <div class="field"><label for="qissue">What's the project?</label><textarea id="qissue" placeholder="e.g. new build foundations, underpinning, drainage..."></textarea></div>
+        <button class="btn btn-primary" type="submit"><iconify-icon icon="mdi:send-variant-outline"></iconify-icon>Send my details</button>
+      </form>
+      <p class="fine">Demo form &middot; not yet connected to a live inbox</p>
+    </div>
+  </div>
+</header>
+
+<div class="marquee">
+  <div class="mtrack">
+    <span><iconify-icon icon="mdi:foundation"></iconify-icon>Foundations &amp; Piling</span>
+    <span><iconify-icon icon="mdi:crane"></iconify-icon>Underpinning</span>
+    <span><iconify-icon icon="mdi:home-remove-outline"></iconify-icon>Demolition</span>
+    <span><iconify-icon icon="mdi:water-pump"></iconify-icon>Drainage &amp; Excavation</span>
+    <span><iconify-icon icon="mdi:office-building-outline"></iconify-icon>Residential &amp; Commercial</span>
+    <span><iconify-icon icon="mdi:map-marker-outline"></iconify-icon>Horsham</span>
+    <span><iconify-icon icon="mdi:map-marker-outline"></iconify-icon>Worthing</span>
+    <span><iconify-icon icon="mdi:map-marker-outline"></iconify-icon>Brighton</span>
+    <span><iconify-icon icon="mdi:map-marker-outline"></iconify-icon>London</span>
+    <span><iconify-icon icon="mdi:foundation"></iconify-icon>Foundations &amp; Piling</span>
+    <span><iconify-icon icon="mdi:crane"></iconify-icon>Underpinning</span>
+    <span><iconify-icon icon="mdi:home-remove-outline"></iconify-icon>Demolition</span>
+    <span><iconify-icon icon="mdi:water-pump"></iconify-icon>Drainage &amp; Excavation</span>
+    <span><iconify-icon icon="mdi:office-building-outline"></iconify-icon>Residential &amp; Commercial</span>
+    <span><iconify-icon icon="mdi:map-marker-outline"></iconify-icon>Horsham</span>
+    <span><iconify-icon icon="mdi:map-marker-outline"></iconify-icon>Worthing</span>
+    <span><iconify-icon icon="mdi:map-marker-outline"></iconify-icon>Brighton</span>
+    <span><iconify-icon icon="mdi:map-marker-outline"></iconify-icon>London</span>
+  </div>
+</div>
+
+<section id="services">
+  <div class="wrap">
+    <div class="sechead" data-reveal>
+      <div class="eyebrow">What we do</div>
+      <h2>One contractor, every stage of groundworks.</h2>
+      <p>From piled foundations on complex sites to full site clearance and drainage.</p>
+    </div>
+    <div class="bento">
+      <div class="bcard big photo" style="background-image:url('img/proj-nyetimber.jpg')" data-reveal>
+        <iconify-icon icon="mdi:foundation"></iconify-icon>
+        <div><h4>Foundations, Piling &amp; Underpinning</h4><p>Complex and large-scale foundation work, including projects like Nyetimber Estate.</p></div>
+      </div>
+      <div class="bcard" data-reveal><iconify-icon icon="mdi:home-remove-outline"></iconify-icon><h4>Demolition</h4><p>Full and partial demolition, residential and commercial.</p></div>
+      <div class="bcard" data-reveal><iconify-icon icon="mdi:water-pump"></iconify-icon><h4>Excavation &amp; Drainage</h4><p>Site excavation and drainage systems done to spec.</p></div>
+      <div class="bcard" data-reveal><iconify-icon icon="mdi:office-building-outline"></iconify-icon><h4>Commercial Groundworks</h4><p>Groundworks for commercial and new-build developments.</p></div>
+      <div class="bcard" data-reveal><iconify-icon icon="mdi:home-city-outline"></iconify-icon><h4>Residential Groundworks</h4><p>Extensions, new builds, and residential site work.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="projects" style="padding-top:0">
+  <div class="wrap">
+    <div class="sechead" data-reveal>
+      <div class="eyebrow">Recent work</div>
+      <h2>Real sites, real projects.</h2>
+      <p>A sample of completed groundworks projects across the region.</p>
+    </div>
+    <div class="gallery">
+      <div class="gitem" data-reveal onclick="openLightbox(this)"><img loading="lazy" src="img/proj-nyetimber.jpg" alt="BVMH Groundworks project at Nyetimber Estate"><span class="tag">Nyetimber Estate</span></div>
+      <div class="gitem" data-reveal onclick="openLightbox(this)"><img loading="lazy" src="img/proj-monster.jpg" alt="BVMH Groundworks large-scale project"><span class="tag">Large-scale build</span></div>
+      <div class="gitem" data-reveal onclick="openLightbox(this)"><img loading="lazy" src="img/proj-2.jpg" alt="BVMH Groundworks completed project"><span class="tag">Foundations</span></div>
+      <div class="gitem" data-reveal onclick="openLightbox(this)"><img loading="lazy" src="img/proj-3.jpg" alt="BVMH Groundworks completed project"><span class="tag">Groundworks</span></div>
+      <div class="gitem" data-reveal onclick="openLightbox(this)"><img loading="lazy" src="img/proj-4.jpg" alt="BVMH Groundworks completed project"><span class="tag">Site work</span></div>
+      <div class="gitem" data-reveal onclick="openLightbox(this)"><img loading="lazy" src="img/proj-5.jpg" alt="BVMH Groundworks completed project"><span class="tag">Completed project</span></div>
+    </div>
+  </div>
+</section>
+
+<div class="lightbox" id="lightbox" onclick="closeLightbox()">
+  <span class="close">&times;</span>
+  <img id="lightboxImg" src="" alt="Enlarged project photo">
+</div>
+
+<section id="process" style="padding-top:0">
+  <div class="wrap">
+    <div class="sechead" data-reveal>
+      <div class="eyebrow">How it works</div>
+      <h2>Straightforward, start to finish.</h2>
+    </div>
+    <div class="steps">
+      <div class="step" data-reveal><div class="stepnum">01</div><h4>Free site visit</h4><p>Book a no-obligation site visit and quote, whatever the scale of the job.</p></div>
+      <div class="step" data-reveal><div class="stepnum">02</div><h4>Trading since 2004</h4><p>Over two decades in business, with a team carrying 45+ years combined experience.</p></div>
+      <div class="step" data-reveal><div class="stepnum">03</div><h4>Founder-led</h4><p>Run by Ben Humphries, hands-on across residential and commercial projects.</p></div>
+      <div class="step" data-reveal><div class="stepnum">04</div><h4>Delivered to spec</h4><p>From piled raft foundations to full site clearance, done properly.</p></div>
+    </div>
+  </div>
+</section>
+
+<div class="band">
+  <div class="bandgrid">
+    <div class="banditem" data-reveal><iconify-icon icon="mdi:star-outline"></iconify-icon><div><h4>150+ Checkatrade Reviews</h4><p>A real track record across residential and commercial clients.</p></div></div>
+    <div class="banditem" data-reveal><iconify-icon icon="mdi:account-hard-hat-outline"></iconify-icon><div><h4>45+ Years Combined Experience</h4><p>An experienced team, not a single-operator outfit.</p></div></div>
+    <div class="banditem" data-reveal><iconify-icon icon="mdi:map-marker-radius-outline"></iconify-icon><div><h4>West Sussex &amp; London</h4><p>Based in Horsham, working across the wider region.</p></div></div>
+  </div>
+</div>
+
+<section id="reviews">
+  <div class="wrap">
+    <div class="sechead" data-reveal>
+      <div class="eyebrow">Reputation</div>
+      <h2>Trusted by builders and developers.</h2>
+    </div>
+    <div class="revwrap">
+      <div class="revstat" data-reveal>
+        <div class="big">150+</div>
+        <p>positive reviews on Checkatrade</p>
+      </div>
+      <div class="revcard" data-reveal>
+        <h4>Worked with builders and developers across the region</h4>
+        <p>BVMH Groundworks has delivered projects for building companies including Facit Homes, ASH, and JG, plus site work in Croydon and Southampton, alongside residential clients across West Sussex.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="areas" style="padding-top:0">
+  <div class="wrap">
+    <div class="sechead" data-reveal>
+      <div class="eyebrow">Where we work</div>
+      <h2>West Sussex, and beyond.</h2>
+      <p>Based in Horsham, covering the wider South East and London.</p>
+    </div>
+    <div class="arwrap">
+      <div class="chips" data-reveal>
+        <span class="chip"><iconify-icon icon="mdi:map-marker"></iconify-icon>Horsham</span>
+        <span class="chip"><iconify-icon icon="mdi:map-marker"></iconify-icon>Worthing</span>
+        <span class="chip"><iconify-icon icon="mdi:map-marker"></iconify-icon>Brighton</span>
+        <span class="chip"><iconify-icon icon="mdi:map-marker"></iconify-icon>West Sussex</span>
+        <span class="chip"><iconify-icon icon="mdi:map-marker"></iconify-icon>London</span>
+        <div style="margin-top:20px;font-size:13.5px;color:var(--mut);display:flex;align-items:center;gap:8px">
+          <iconify-icon icon="mdi:map-marker-radius-outline" style="color:var(--blue2);font-size:17px"></iconify-icon>
+          Sunnydell, Brooks Green, Horsham, RH13 0JW
+        </div>
+      </div>
+      <div class="mapwrap" data-reveal>
+        <iframe src="https://maps.google.com/maps?q=Sunnydell,+Brooks+Green,+Horsham,+RH13+0JW&z=10&output=embed"
+          loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="BVMH Groundworks service area map"></iframe>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="faq">
+  <div class="wrap">
+    <div class="sechead" data-reveal>
+      <div class="eyebrow">Questions</div>
+      <h2>Good to know.</h2>
+    </div>
+    <div class="faq">
+      <div class="qitem" data-reveal>
+        <div class="qhead" onclick="toggleFaq(this)">Do you handle both residential and commercial projects?<iconify-icon icon="mdi:plus"></iconify-icon></div>
+        <div class="qbody"><p>Yes, from residential extensions and new builds to commercial developments, including work for building companies like Facit Homes.</p></div>
+      </div>
+      <div class="qitem" data-reveal>
+        <div class="qhead" onclick="toggleFaq(this)">What does a site visit involve?<iconify-icon icon="mdi:plus"></iconify-icon></div>
+        <div class="qbody"><p>A free, no-obligation site visit to assess the job and put together a proper quote before any work starts.</p></div>
+      </div>
+      <div class="qitem" data-reveal>
+        <div class="qhead" onclick="toggleFaq(this)">Do you do piling and underpinning?<iconify-icon icon="mdi:plus"></iconify-icon></div>
+        <div class="qbody"><p>Yes, including piled raft foundations for complex sites, alongside standard foundations and underpinning work.</p></div>
+      </div>
+      <div class="qitem" data-reveal>
+        <div class="qhead" onclick="toggleFaq(this)">What areas do you cover?<iconify-icon icon="mdi:plus"></iconify-icon></div>
+        <div class="qbody"><p>Based in Horsham, covering West Sussex including Worthing and Brighton, plus London and the wider South East.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="finalcta" data-reveal>
+      <h2>Got a groundworks project coming up?</h2>
+      <p>Free, no-obligation site visit and quote. Foundations to full site clearance.</p>
+      <div class="herobtns" style="justify-content:center">
+        <a class="btn btn-primary" href="tel:01903536587"><iconify-icon icon="mdi:phone"></iconify-icon>Call 01903 536587</a>
+        <a class="btn btn-ghost" href="#quote"><iconify-icon icon="mdi:home-search-outline"></iconify-icon>Book a site visit online</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="footgrid">
+      <div>
+        <a class="brand" href="#top"><span class="logobadge"><img src="img/logo.png" alt="BVMH Groundworks logo" style="height:30px"></span></a>
+        <p style="margin-top:14px;max-width:320px">Groundworks contractor serving West Sussex and London since 2004. Founded by Ben Humphries.</p>
+      </div>
+      <div>
+        <h5>Services</h5>
+        <a href="#services">Foundations &amp; Piling</a>
+        <a href="#services">Underpinning</a>
+        <a href="#services">Demolition</a>
+        <a href="#services">Drainage</a>
+      </div>
+      <div>
+        <h5>Contact</h5>
+        <a href="tel:01903536587">01903 536587</a>
+        <a href="mailto:info@bvmhgroundworks.com">info@bvmhgroundworks.com</a>
+        <a href="#">Sunnydell, Brooks Green, Horsham RH13 0JW</a>
+      </div>
+    </div>
+    <div class="footbottom">
+      <span>&copy; BVMH Groundworks &middot; Horsham, West Sussex</span>
+      <span>Concept demo prepared by AG Consulting</span>
+    </div>
+  </div>
+</footer>
+
+<div class="mobilecta">
+  <a class="call" href="tel:01903536587"><iconify-icon icon="mdi:phone"></iconify-icon> Call</a>
+  <a class="quote" href="#quote"><iconify-icon icon="mdi:home-search-outline"></iconify-icon> Site Visit</a>
+</div>
+
+<script>
+  const nav = document.getElementById('nav');
+  window.addEventListener('scroll', () => {
+    nav.classList.toggle('shrink', window.scrollY > 40);
+  }, {passive:true});
+
+  const revealEls = document.querySelectorAll('[data-reveal]');
+  revealEls.forEach((el,i)=> el.style.transitionDelay = (i%6)*70 + 'ms');
+  const io = new IntersectionObserver((entries)=>{
+    entries.forEach(en=>{ if(en.isIntersecting){ en.target.classList.add('in'); io.unobserve(en.target); } });
+  }, {threshold:.12});
+  revealEls.forEach(el=>io.observe(el));
+
+  function toggleFaq(head){
+    const item = head.parentElement;
+    const body = item.querySelector('.qbody');
+    const wasOpen = item.classList.contains('open');
+    document.querySelectorAll('.qitem.open').forEach(o=>{ o.classList.remove('open'); o.querySelector('.qbody').style.maxHeight = null; });
+    if(!wasOpen){ item.classList.add('open'); body.style.maxHeight = body.scrollHeight + 'px'; }
+  }
+
+  function openLightbox(el){
+    const src = el.querySelector('img').src;
+    document.getElementById('lightboxImg').src = src;
+    document.getElementById('lightbox').classList.add('open');
+  }
+  function closeLightbox(){ document.getElementById('lightbox').classList.remove('open'); }
+</script>
+</body>
+</html>
